@@ -1,6 +1,7 @@
 Welcome to the nonprofit_data wiki!
 
 # EXEMPT ORGANIZATIONS BUSINESS MASTER FILE EXTRACT (EO BMF)
+
 ## INTRODUCTION
 Exempt organization information is extracted monthly from the Internal Revenue Service’s Business Master File. This is a
 cumulative file, and the data are the most recent information the IRS has for these organizations.
@@ -67,13 +68,17 @@ NTEE_CD     National Taxonomy of Exempt Entities (NTEE) Code
 SORT_NAME   Sort Name (Secondary Name Line)
 
 ## DEFINITIONS
+
 ### EMPLOYER IDENTIFICATION NUMBER (EIN)
 Employer Identification Number (EIN) is a nine digit number assigned by the IRS to identify a particular organization’s
 account.
+
 ### IN CARE OF NAME
 In Care Of Name is the person (officer, director, etc.) to whose attention any correspondence should be directed.
+
 ### GROUP EXEMPTION NUMBER (GEN)
 This is a four-digit internal number assigned to central/parent organizations holding group exemption letters.
+
 ### AFFILIATION CODE
 Affiliation Code defines the organizational grouping.
 Code Description
@@ -90,19 +95,23 @@ organization.
 Regional or Geographic grouping of organizations.
  * 8 Central - This code is used if the organization is a parent (group ruling) and is a church or 501(c)(1) organization.
  * 9 Subordinate - This code is used if the organization is a subordinate in a group ruling.
+
 ### SUBSECTION CODE AND CLASSIFICATION CODE
 Subsection Codes are the codes shown under section 501(c) of the Internal Revenue Code of 1986, which define the
 category under which an organization may be exempt. A table of subsection and classification codes (which reflects a
 further breakdown of the Internal Revenue Code subsections) can be found in the section entitled "Table of EO Subsection
 and Classification Codes" (below). One to four different classification codes may be present.
+
 ### RULING DATE
 This is the month and year (YYYYMM) on a ruling or determination letter recognizing the organization's exempt status.
+
 ### DEDUCTIBILITY CODE
 Deductibility Code signifies whether contributions made to an organization are deductible.
 Code Description:
  * 1 Contributions are deductible.
  * 2 Contributions are not deductible.
  * 4 Contributions are deductible by treaty (foreign organizations).
+
 ### FOUNDATION CODE
  * 00 All organizations except 501(c)(3)
  * 02 Private operating foundation exempt from paying excise taxes on investment income
@@ -127,12 +136,14 @@ contributions, fees, and gross receipts related to exempt purposes. 509(a)(2)
  * 22 509(a)(3) Type II 
  * 23 509(a)(3) Type III functionally integrated
  * 24 509(a)(3) Type III not functionally integrated
+
 ### TYPE OF ORGANIZATION CODE
  * 1 Corporation
  * 2 Trust
  * 3 Co-operative
  * 4 Partnership
  * 5 Association
+
 ### ADVANCE RULING EXPIRATION DATE
 Elimination of the Advance Ruling Process
 
