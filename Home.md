@@ -280,9 +280,11 @@ or local numbers for subordinate organizations of group rulings.
  * 71 1 Charitable Risk Pool
  * 81 1 Qualified State-Sponsored Tuition Program
  * 92 1 4947(a)(1) - Private Foundation (Form 990PF Filer)
+
 ### ACTIVITY CODES
 An organization formerly listed up to three activity codes on application Forms 1023 and 1024. These are codes which reflect an organization's purposes, activities, operations, or type. From one to three activity codes may be in this field.
 Note: activity codes became obsolete with the adoption of the National Taxonomy of Exempt Entity (NTEE) coding system in January 1995. However, organizations determined to be exempt prior to that date will reflect the activity codes previously assigned.
+
 #### Religious Activities
  * 001 Church, synagogue, etc
  * 002 Association or convention of churches
@@ -295,6 +297,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * -- Book store (use 918)
  * -- Genealogical activities (use 094)
  * 029 Other religious activities
+
 #### Schools, Colleges and Related Activities
  * 030 School, college, trade school, etc.
  * 031 Special school for the blind, handicapped, etc
@@ -321,6 +324,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * -- Scientific research (see Scientific Research Activities)
  * 046 Private school
  * 059 Other school related activities
+
 #### Cultural, Historical of Other Educational Activities
  * 060 Museum, zoo, planetarium, etc.
  * 061 Library
@@ -339,6 +343,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * -- Gifts or grants to individuals (use 561)
  * -- Financial support of cultural organizations (use 602)
  * 119 Other cultural or historical activities
+
 #### Other Instructions and Training Activities
  * 120 Publishing activities
  * 121 Radio or television broadcasting
@@ -349,6 +354,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 126 Apprentice training
  * -- Travel tours (use 299)
  * 149 Other instruction and training
+
 #### Health Services and Related Activities
  * 150 Hospital
  * 151 Hospital auxiliary
@@ -371,11 +377,13 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 168 In-faculty group practice association
  * 169 Hospital pharmacy, parking facility, food services, etc.
  * 179 Other health services
+
 #### Scientific Research Activities
  * 180 Contact or sponsored scientific research for industry
  * 181 Scientific research for government
  * -- Scientific research (diseases)(use 161)
  * 199 Other scientific research activities
+
 #### Business and Professional Organizations
  * 200 Business promotion (chamber of commerce, business league, etc.
  * 201 Real estate association
@@ -396,6 +404,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 212 Assigned risk insurance activities
  * 213 Tourist bureau
  * 229 Other business or professional group
+
 #### Farming and Related Activities
  * 230 Farming
  * 231 Farm bureau
@@ -408,6 +417,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 236 Dairy herd improvement association 
  * 237 Breeders association
  * 249 Other farming and related activities
+
 #### Mutual Organizations
  * 250 Mutual ditch, irrigation, telephone, electric company or like organization
  * 251 Credit union
@@ -417,6 +427,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * -- Farmers cooperative marketing or purchasing (use 234)
  * -- Cooperative hospital service organization (use 157)
  * 259 Other mutual organization
+
 #### Employee of Membership Benefit Organizations
  * 260 Fraternal Beneficiary society, order, or association
  * 261 Improvement of conditions of workers
@@ -429,6 +440,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 268 Pension or retirement benefits
  * 269 Vacation benefits
  * 279 Other services or benefits to members or employees
+
 #### Sports, Athletic Recreational and Social Activities
  * 280 Country club
  * 281 Hobby club
@@ -451,6 +463,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 317 Other sports or athletic activities
  * 318 Other recreational activities
  * 319 Other social activities
+
 #### Youth Activities
  * 320 Boy Scouts, Girl Scouts, etc.
  * 321 Boys Club, Little League, etc.
@@ -462,6 +475,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 327 Prevention of cruelty to children
  * 328 Combat juvenile delinquency
  * 349 Other youth organization or activities
+
 #### Conservation, Environmental and Beautification Activities
  * 350 Preservation of natural resources (conservation)
  * 351 Combating or preventing pollution (air, water, etc)
@@ -473,6 +487,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 355 Wildlife sanctuary or refuge
  * 356 Garden club
  * 379 Other conservation, environmental or beautification activities
+
 #### Housing Activities
  * 380 Low-income housing
  * 381 Low and moderate income housing
@@ -482,6 +497,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * -- Orphanage (use 326)
  * 398 Instruction and guidance on housing
  * 399 Other housing activities
+
 #### Inner City or Community Activities
  * 400 Area development, redevelopment of renewal
  * -- Housing (see Housing Activities
@@ -501,17 +517,20 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * -- Rescue squad (use 158)
  * 408 Community service organization
  * 429 Other inner city or community benefit activities
+
 #### Civil Rights Activities
  * 430 Defense of human and civil rights
  * 431 Elimination of prejudice and discrimination (race, religion, sex, national origin, etc)
  * 432 Lessen neighborhood tensions
 449 Other civil rights activities 
+
 #### Litigation and Legal Aid Activities
  * 460 Public interest litigation activities
  * 461 Other litigation or support of litigation
  * 462 Legal aid to indigents
  * 463 Providing bail
  * 465 Plan under IRC section 120
+
 #### Legislative and Political Activities
  * 480 Propose, support, or oppose legislation
  * 481 Voter information on issues or candidates
@@ -519,6 +538,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 483 Support, oppose, or rate political candidates
  * 484 Provide facilities or services for political campaign activities
  * 509 Other legislative and political activities
+
 #### Advocacy Attempt to influence public opinion concerning:
  * 510 Firearms control
  * 511 Selective Service System
@@ -555,6 +575,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 542 Birth control methods
  * 543 Legalized abortion
  * 559 Other matters
+
 #### Other Activities Directed to Individuals
  * 560 Supplying money, goods or services to the poor
  * 561 Gifts or grants to individuals (other than scholarships)
@@ -574,11 +595,13 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 574 Day care center
  * 575 Services for the aged (see also 153 ad 382)
  * -- Training f or aid to the handicapped (see 031 and 160)
+
 #### Activities Purposes and Activities
  * 600 Community Chest, United Way, etc.
  * 601 Booster club
  * 602 Gifts, grants, or loans to other organizations
  * 603 Non-financial services of facilities to other organizations
+
 #### Other Purposes and Activities
  * 900 Cemetery or burial activities
  * 901 Perpetual (care fund (cemetery, columbarium, etc)
@@ -615,6 +638,7 @@ Note: activity codes became obsolete with the adoption of the National Taxonomy 
  * 994 Described in section 170(b)1)(a)(vi) of the Code
  * 995 Described in section 509(a)(2) of the Code
  * 998 "Unspecified"
+
 ### National Taxonomy of Exempt Entities (NTEE) Code
 The National Taxonomy of Exempt Entities (NTEE) Code is a four digit code used to classify an exempt organization in terms of its primary exempt activity. A table of the codes found in the first three-digits can be found described below. The first digit (Common Code) is a modifier used to describe activities in support of nonprofit organizations. The fourth digit further defines the classification of the organization and is not defined here.
 Common Codes (first digit)
@@ -647,6 +671,7 @@ Common Codes (first digit)
 
 ### NATIONAL TAXONOMY OF EXEMPT ENTITIES - CORE CODES
  * N.E.C. (Not Elsewhere Classified)
+
 #### A Arts, Culture and Humanities
  * A01 Alliance/Advocacy Organizations
  * A02 Management & Technical Assistance
@@ -687,6 +712,7 @@ Common Codes (first digit)
  * A84 Commemorative Events
  * A90 Arts Service Organizations and Activities
  * A99 Arts, Culture, and Humanities N.E.C.
+
 #### B Education
  * B01 Alliance/Advocacy Organizations
  * B02 Management & Technical Assistance
@@ -716,6 +742,7 @@ Common Codes (first digit)
  * B92 Remedial Reading, Reading Encouragement
  * B94 Parent/Teacher Group
  * B99 Education N.E.C.
+
 #### C Environmental Quality, Protection and Beautification
  * C01 Alliance/Advocacy Organizations
  * C02 Management & Technical Assistance
@@ -737,6 +764,7 @@ Common Codes (first digit)
  * C50 Environmental Beautification and Aesthetics
  * C60 Environmental Education and Outdoor Survival Programs
  * C99 Environmental Quality, Protection, and Beautification N.E.C.
+
 #### D Animal-Related
  * D01 Alliance/Advocacy Organizations
  * D02 Management & Technical Assistance
@@ -756,6 +784,7 @@ Common Codes (first digit)
  * D60 Other Services - Specialty Animals
  * D61 Animal Training, Behavior
  * D99 Animal-Related N.E.C.
+
 #### E Health - General and Rehabilitative
  * E01 Alliance/Advocacy Organizations
  * E02 Management & Technical Assistance 
@@ -786,6 +815,7 @@ Common Codes (first digit)
  * E91 Nursing, Convalescent Facilities
  * E92 Home Health Care
  * E99 Health - General and Rehabilitative N.E.C.
+
 #### F Mental Health, Crisis Intervention
  * F01 Alliance/Advocacy Organizations
  * F02 Management & Technical Assistance
@@ -812,6 +842,7 @@ Common Codes (first digit)
  * F70 Mental Health Disorders
  * F80 Mental Health Association, Multipurpose
  * F99 Mental Health, Crisis Intervention N.E.C.
+
 #### G Diseases, Disorders, Medical Disciplines 
  * G01 Alliance/Advocacy Organizations
  * G02 Management & Technical Assistance
@@ -847,6 +878,7 @@ Common Codes (first digit)
  * G98 Pediatrics
  * G9B Surgery
  * G99 Diseases, Disorders, Medical Disciplines N.E.C.
+
 #### H Medical Research
  * H01 Alliance/Advocacy Organizations
  * H02 Management & Technical Assistance
@@ -882,6 +914,7 @@ Common Codes (first digit)
  * H98 Pediatrics Research
  * H9B Surgery Research
  * H99 Medical Research N.E.C.
+
 #### I Crime, Legal-Related
  * I01 Alliance/Advocacy Organizations
  * I02 Management & Technical Assistance
@@ -908,6 +941,7 @@ Common Codes (first digit)
  * I80 Legal Services
  * I83 Public * Interest Law, Litigation
  * I99 Crime, Legal Related N.E.C.
+
 #### J Employment, Job-Related
  * J01 Alliance/Advocacy Organizations
  * J02 Management & Technical Assistance
@@ -924,6 +958,7 @@ Common Codes (first digit)
  * J33 Sheltered Remunerative Employment, Work Activity Center N.E.C. 
  * J40 Labor Unions, Organizations
  * J99 Employment, Job Related N.E.C.
+
 #### K Food, Agriculture and Nutrition
  * K01 Alliance/Advocacy Organizations
  * K02 Management & Technical Assistance
@@ -944,6 +979,7 @@ Common Codes (first digit)
  * K40 Nutrition Programs
  * K50 Home Economics
  * K99 Food, Agriculture, and Nutrition N.E.C.
+
 #### L Housing, Shelter
  *  L01 Alliance/Advocacy Organizations
  *  L02 Management & Technical Assistance
@@ -964,6 +1000,7 @@ Common Codes (first digit)
  *  L81 Home Improvement and Repairs
  *  L82 Housing Expense Reduction Support
  *  L99 Housing, Shelter N.E.C.
+
 #### M Public Safety, Disaster Preparedness and Relief
  * M01 Alliance/Advocacy Organizations
  * M02 Management & Technical Assistance
@@ -979,6 +1016,7 @@ Common Codes (first digit)
  * M41 First Aid Training, Services
  * M42 Automotive Safety
  * M99 Public Safety, Disaster Preparedness, and Relief N.E.C.
+
 #### N Recreation, Sports, Leisure, Athletics
  * N01 Alliance/Advocacy Organizations
  * N02 Management & Technical Assistance
@@ -1010,6 +1048,7 @@ Common Codes (first digit)
  * N72 Special Olympics
  * N80 Professional Athletic Leagues
  * N99 Recreation, Sports, Leisure, Athletics N.E.C.
+
 #### O Youth Development
  * O01 Alliance/Advocacy Organizations
  * O02 Management & Technical Assistance
@@ -1035,6 +1074,7 @@ Common Codes (first digit)
  * O54 Youth Development - Citizenship Programs
  * O55 Youth Development - Religious Leadership
  * O99 Youth Development N.E.C.
+
 #### P Human Services - Multipurpose and Other
  * P01 Alliance/Advocacy Organizations
  * P02 Management & Technical Assistance
@@ -1081,6 +1121,7 @@ Common Codes (first digit)
  * P86 Blind/Visually Impaired Centers, Services
  * P87 Deaf/Hearing Impaired Centers, Services
  * P99 Human Services - Multipurpose and Other N.E.C.
+
 ####Q International, Foreign Affairs and National Security
  * Q01 Alliance/Advocacy Organizations 
  * Q02 Management & Technical Assistance
@@ -1104,6 +1145,7 @@ Common Codes (first digit)
  * Q70 International Human Rights
  * Q71 International Migration, Refugee Issues
  * Q99 International, Foreign Affairs, and National Security N.E.C.
+
 #### R Civil Rights, Social Action, Advocacy
  * R01 Alliance/Advocacy Organizations
  * R02 Management & Technical Assistance
@@ -1126,6 +1168,7 @@ Common Codes (first digit)
  * R63 Censorship, Freedom of Speech and Press Issues
  * R67 Right to Die, Euthanasia Issues
  * R99 Civil Rights, Social Action, Advocacy N.E.C.
+
 #### S Community Improvement, Capacity Building
  * S01 Alliance/Advocacy Organizations
  * S02 Management & Technical Assistance
@@ -1150,6 +1193,7 @@ Common Codes (first digit)
  * S81 Women's Service Clubs
  * S82 Men's Service Clubs
  * S99 Community Improvement, Capacity Building N.E.C.
+
 #### T Philanthropy, Voluntarism and Grantmaking Foundations
  * T01 Alliance/Advocacy Organizations
  * T02 Management & Technical Assistance
@@ -1169,6 +1213,7 @@ Common Codes (first digit)
  * T70 Fund Raising Organizations That Cross Categories
  * T90 Named Trusts/Foundations N.E.C.
  * T99 Philanthropy, Voluntarism, and Grantmaking Foundations N.E.C.
+
 #### U Science and Technology Research Institutes, Services
  * U01 Alliance/Advocacy Organizations
  * U02 Management & Technical Assistance
@@ -1189,6 +1234,7 @@ Common Codes (first digit)
  * U42 Engineering
  * U50 Biological, Life Science Research
  * U99 Science and Technology Research Institutes, Services N.E.C.
+
 #### V Social Science Research Institutes, Services 
  *  V01 Alliance/Advocacy Organizations
  *  V02 Management & Technical Assistance
@@ -1213,6 +1259,7 @@ Common Codes (first digit)
  *  V36 Gerontology (as a social science)
  *  V37 Labor Studies
  *  V99 Social Science Research Institutes, Services N.E.C.
+
 #### W Public, Society Benefit - Multipurpose and Other
  * W01 Alliance/Advocacy Organizations
  * W02 Management & Technical Assistance
@@ -1233,6 +1280,7 @@ Common Codes (first digit)
  * W80 Public Utilities
  * W90 Consumer Protection, Safety
  * W99 Public, Society Benefit - Multipurpose and Other N.E.C.
+
 #### X Religion-Related, Spiritual Development
  * X01 Alliance/Advocacy Organizations
  * X02 Management & Technical Assistance
@@ -1255,6 +1303,7 @@ Common Codes (first digit)
  * X84 Religious Radio
  * X90 Interfaith Issues
  * X99 Religion Related, Spiritual Development N.E.C.
+
  #### Y Mutual/Membership Benefit Organizations, Other
  * Y01 Alliance/Advocacy Organizations
  * Y02 Management & Technical Assistance
@@ -1279,5 +1328,6 @@ Organizations
  * Y44 Voluntary Employees Beneficiary Associations (Government)
  * Y50 Cemeteries, Burial Services
  * Y99 Mutual/Membership Benefit Organizations, Other N.E.C.
+
 #### Z Unknown
  * Z99 Unknown 
