@@ -644,6 +644,7 @@ Common Codes (first digit)
  * X Religion-Related, Spiritual Development
  * Y Mutual/Membership Benefit Organizations, Other
  * Z Unknown
+
 ### NATIONAL TAXONOMY OF EXEMPT ENTITIES - CORE CODES
  * N.E.C. (Not Elsewhere Classified)
 #### A Arts, Culture and Humanities
